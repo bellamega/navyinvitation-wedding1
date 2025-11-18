@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation - Evelyn & Raymond</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cover Page -->
+    <div class="cover-page" id="coverPage">
+        <div class="invitation-card">
+            <div class="header">
+                <h1>Wedding Invitation</h1>
+            </div>
+
+            <div class="photo-section">
+                <div class="photo-placeholder">
+                        <div class="couple-silhouette">
+                            <img src="images/couple2.jpg" alt="Couple" />
+                        </div>
+                    </div>
+                <button class="open-invitation-btn" onclick="openInvitation()">
+                    <i class="far fa-envelope"></i>
+                    Open Invitation
+                </button>
+            </div>
+
+            <div class="names-section">
+                <div class="names">Evelyn</div>
+                <div class="ampersand">&</div>
+                <div class="names">Raymond</div>
+            </div>
+
+            <div class="date-section">
+                <div class="date-box">
+                    Wednesday, 31 December 2025
+                </div>
+            </div>
+
+            <div class="decorative-line"></div>
+
+            <div class="footer">
+                <div class="to-label">To:</div>
+                <div class="recipient">Mr/Mrs/Ms</div>
+                <div class="recipient">Kayla</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Page -->
+    <div class="main-page" id="mainPage">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="ornament-top">❋</div>
+            
+            <div class="hero-photo">
+                <img src="images/couple1.jpg" alt="Evelyn & Raymond" />
+            </div>
+            
+            <div class="hero-names">
+                Evelyn & Raymond
+            </div>
+            
+            <div class="hero-date">
+                Wednesday, 31 December 2025
+            </div>
+
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Couple Section -->
+        <section class="section">
+            <h2 class="section-title">The Couple</h2>
+            <div class="couple-container">
+                <div class="couple-card">
+                    <div class="couple-photo">
+                        <img src="images/female.png" alt="Evelyn" />
+                    </div>
+                    <h3 class="couple-name">Evelyn Callista</h3>
+                    <p class="couple-info">
+                        Putri pertama dari<br>
+                        Bapak John & Ibu Maria
+                    </p>
+                    <div class="social-icons">
+                        <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                        <div class="social-icon"><i class="fab fa-facebook"></i></div>
+                        <div class="social-icon"><i class="fab fa-twitter"></i></div>
+                        <div class="social-icon"><i class="fab fa-tiktok"></i></div>
+                    </div>
+                </div>
+
+                <div class="couple-card">
+                    <div class="couple-photo">
+                        <img src="images/male.png" alt="Raymond" />
+                    </div>
+                    <h3 class="couple-name">Raymond & Isaac</h3>
+                    <p class="couple-info">
+                        Putra kedua dari<br>
+                        Bapak David & Ibu Sarah
+                    </p>
+                    <div class="social-icons">
+                        <div class="social-icon"><i class="fab fa-instagram"></i></div>
+                        <div class="social-icon"><i class="fab fa-facebook"></i></div>
+                        <div class="social-icon"><i class="fab fa-twitter"></i></div>
+                        <div class="social-icon"><i class="fab fa-tiktok"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wedding Events Section -->
+        <section class="section section-dark">
+            <h2 class="section-title">Wedding Ceremony</h2>
+            
+            <div class="event-card">
+                <h3 class="event-title">Akad Nikah</h3>
+                <div class="event-details">
+                    <p><strong>Rabu, 31 Desember 2025</strong></p>
+                    <p>Pukul 09.00 - 11.00 WIB</p>
+                    <p>Grand Ballroom Hotel Mulia<br>Jakarta</p>
+                </div>
+                <button class="btn">Add to Calendar</button>
+                <button class="btn">View Maps</button>
+            </div>
+
+            <h2 class="section-title">Reception</h2>
+            
+            <div class="event-card">
+                <h3 class="event-title">Resepsi</h3>
+                <div class="event-details">
+                    <p><strong>Rabu, 31 Desember 2025</strong></p>
+                    <p>Pukul 18.00 - 21.00 WIB</p>
+                    <p>Grand Ballroom Hotel Mulia<br>Jakarta</p>
+                </div>
+                <button class="btn">Add to Calendar</button>
+                <button class="btn">View Maps</button>
+            </div>
+        </section>
+
+        <!-- Love Story Section -->
+        <section class="section">
+            <h2 class="section-title">Our Love Story</h2>
+            <div class="closing-text">
+                <p style="margin-bottom: 20px;">
+                    "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."
+                </p>
+                <p><strong>(QS. Ar-Rum: 21)</strong></p>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section section-dark">
+            <h2 class="section-title">Our Gallery</h2>
+            <div class="gallery">
+                    <div class="gallery-item large"><img src="images/galeri1.jpg" alt="Galeri 1"></div>
+                    <div class="gallery-item"><img src="images/galeri2.jpg" alt="Galeri 2"></div>
+                    <div class="gallery-item"><img src="images/galeri3.jpg" alt="Galeri 3"></div>
+                    <div class="gallery-item"><img src="images/galeri4.jpg" alt="Galeri 4"></div>
+                    <div class="gallery-item"><img src="images/galeri5.jpg" alt="Galeri 5"></div>
+                </div>
+
+            <!-- Meeting Story (added) -->
+            <div class="meeting-story">
+                <h3 class="meeting-title">Bagaimana Kami Bertemu</h3>
+                <p class="meeting-text">Pada suatu hari di sebuah kafe kecil di kota, Evelyn sedang membaca buku favoritnya ketika Raymond tanpa sengaja menumpahkan kopinya. Dari momen canggung itu, mereka mulai berbicara dan menemukan banyak kesamaan — musik, film, dan rasa humor. Sejak saat itu, mereka sering bertemu, jalan-jalan, dan cerita cinta mereka tumbuh sampai hari ini.</p>
+
+                <div class="meeting-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Jan 2019</div>
+                        <div class="timeline-desc">Pertemuan pertama di kafe lokal</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Mei 2020</div>
+                        <div class="timeline-desc">Kencan pertama yang tak terlupakan</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Des 2024</div>
+                        <div class="timeline-desc">Lamaran yang penuh kejutan</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section">
+            <h2 class="section-title">Our Moments</h2>
+            <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+                <div class="moment-card" style="width: 100%; height: 300px; border-radius: 20px; overflow: hidden;">
+                    <img src="images/galeri1.jpg" alt="Our Moment" />
+                    <button class="play-overlay" aria-label="Play video"><i class="fas fa-play"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gift Section -->
+        <section class="section section-dark">
+            <h2 class="section-title">Wedding Gift</h2>
+            <p style="text-align: center; margin-bottom: 30px; color: rgba(255,255,255,0.8);">
+                Doa restu Anda merupakan karunia yang sangat berarti bagi kami.<br>
+                Namun jika memberi adalah ungkapan tanda kasih, Anda dapat memberi kado secara cashless.
+            </p>
+            
+            <div class="gift-section">
+                <div class="gift-card">
+                    <div class="gift-header">
+                        <div class="gift-logo">BCA</div>
+                        <div class="gift-info">
+                            <div class="gift-name">Bank BCA</div>
+                            <div class="gift-number">1234567890</div>
+                            <div class="gift-name">a.n. Evelyn Callista</div>
+                        </div>
+                        <button class="btn">Copy</button>
+                    </div>
+                </div>
+
+                <div class="gift-card">
+                    <div class="gift-header">
+                        <div class="gift-logo">MANDIRI</div>
+                        <div class="gift-info">
+                            <div class="gift-name">Bank Mandiri</div>
+                            <div class="gift-number">0987654321</div>
+                            <div class="gift-name">a.n. Raymond Isaac</div>
+                        </div>
+                        <button class="btn">Copy</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wishes Section -->
+        <section class="section">
+            <h2 class="section-title">Wedding Wishes</h2>
+            <form class="rsvp-form" onsubmit="submitRSVP(event)">
+                <div class="form-group">
+                    <label class="form-label">Nama Lengkap</label>
+                    <input type="text" class="form-input" placeholder="Masukkan nama Anda" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Ucapan & Doa</label>
+                    <textarea class="form-textarea" placeholder="Berikan ucapan dan doa untuk kami..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Kirim Ucapan</button>
+            </form>
+        </section>
+
+        <!-- Instagram Section -->
+        <section class="section section-dark">
+            <h2 class="section-title">Wedding Wishes</h2>
+            <div style="text-align: center;">
+                <p style="margin-bottom: 20px; color: rgba(255,255,255,0.8);">
+                    Tag foto Anda di Instagram dengan hashtag kami
+                </p>
+                <a href="#" class="instagram-follow">
+                    <i class="fab fa-instagram"></i>
+                    Follow Us Here
+                </a>
+            </div>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="section">
+            <h2 class="section-title">Thank You</h2>
+            <div class="closing-text">
+                <p>
+                    Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kami.
+                </p>
+                <br>
+                <p><strong>Atas kehadiran serta doa restu,</strong></p>
+                <p><strong>Kami ucapkan terima kasih.</strong></p>
+                <br>
+                <div class="hero-names" style="font-size: 36px; margin: 30px 0;">
+                    Evelyn & Raymond
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" id="mobileNav" aria-hidden="true">
+        <button class="nav-item" data-target=".hero-section" aria-label="Home"><i class="fas fa-user-friends"></i></button>
+        <button class="nav-item" data-target=".section:nth-of-type(3)" aria-label="Favorites"><i class="far fa-heart"></i></button>
+        <button class="nav-item" data-target=".gallery" aria-label="Gallery"><i class="far fa-image"></i></button>
+        <button class="nav-item" data-target=".gift-section" aria-label="Gift"><i class="fas fa-gift"></i></button>
+        <button class="nav-item active" data-target=".rsvp-form" aria-label="Wishes"><i class="far fa-comment"></i></button>
+    </nav>
+
+    <script src="script.js"></script>
+    <!-- Lightbox for moments -->
+    <div id="lightbox" class="lightbox hidden" role="dialog" aria-hidden="true">
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Close">×</button>
+            <img src="" alt="Moment" />
+        </div>
+    </div>
+</body>
+</html>
